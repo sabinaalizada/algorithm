@@ -27,6 +27,7 @@ public class Main {
         System.out.println(Arrays.toString(findPair(a)));
     }
 
+    // O(n)
     public static int[] findPair(int[] nums)
     {
         Arrays.sort(nums);
