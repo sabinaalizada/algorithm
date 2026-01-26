@@ -60,7 +60,7 @@ public class Main {
             if (num > max1){
                 max2 = max1;  // max2=max_val
                 max1 = num; // max1=-10
-            }else if (num > max2){
+            }else if (num > max2){///
                 max2 = num;
             }
 
